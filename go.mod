@@ -79,3 +79,5 @@ require (
 	google.golang.org/protobuf v1.36.6 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace golang.org/x/crypto v0.40.0 => patch.socket.dev/gopatch/e1ef590c-8745-4c85-a368-74fa732a2828 v0.40.0-socketpatch.1
